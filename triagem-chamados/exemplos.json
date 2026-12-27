@@ -1,0 +1,36 @@
+{
+  "acoes": {
+    "acesso": ["Confirmar qual serviço e qual mensagem de erro aparece.", "Orientar a recuperação de acesso pelo canal oficial, sem pedir senha."],
+    "conectividade": ["Perguntar se a falta de conexão afeta um único dispositivo ou vários.", "Registrar horário e sintomas; seguir o procedimento oficial de suporte."],
+    "lentidao": ["Identificar quando a lentidão começou e quais tarefas são afetadas.", "Solicitar medidas básicas de desempenho autorizadas e encaminhar conforme o procedimento."],
+    "acs": ["Confirmar se o equipamento consta no ACS e o horário do último contato conhecido.", "Consultar o registro autorizado do atendimento e encaminhar divergências ao responsável."],
+    "aplicativo": ["Anotar versão do aplicativo e mensagem de erro.", "Pedir passos para reproduzir o comportamento sem expor dados de clientes."],
+    "financeiro": ["Confirmar a natureza da dúvida de cobrança.", "Encaminhar para o setor responsável, sem coletar informações bancárias no chamado."]
+  },
+  "exemplos": [
+    {"categoria":"acesso","texto":"Não consigo entrar na conta, login apresenta senha inválida"},
+    {"categoria":"acesso","texto":"Esqueci a senha e preciso recuperar acesso ao portal"},
+    {"categoria":"acesso","texto":"Autenticação falhou, usuário bloqueado após tentativas de login"},
+    {"categoria":"acesso","texto":"Conta bloqueada e código de recuperação não chegou"},
+    {"categoria":"conectividade","texto":"Internet sem conexão, todos dispositivos offline"},
+    {"categoria":"conectividade","texto":"Conexão caiu e nenhum aparelho navega na internet"},
+    {"categoria":"conectividade","texto":"Perda de conexão intermitente, internet desconecta várias vezes"},
+    {"categoria":"conectividade","texto":"Internet indisponível, dispositivos não conseguem navegar"},
+    {"categoria":"lentidao","texto":"Computador lento, desempenho ruim e travamentos constantes"},
+    {"categoria":"lentidao","texto":"Sistema demora para carregar e responder, lentidão"},
+    {"categoria":"lentidao","texto":"Navegação lenta e páginas demoram para abrir"},
+    {"categoria":"lentidao","texto":"Processamento devagar, tela congelando durante uso"},
+    {"categoria":"acs","texto":"Equipamento não aparece no ACS, gerenciamento remoto"},
+    {"categoria":"acs","texto":"TR-069 não informa o último contato do CPE no ACS"},
+    {"categoria":"acs","texto":"CWMP apresenta falha de comunicação, dispositivo sem inform"},
+    {"categoria":"acs","texto":"Registro do equipamento e sessão CWMP ausentes no ACS"},
+    {"categoria":"aplicativo","texto":"Aplicativo fecha sozinho ao abrir uma funcionalidade"},
+    {"categoria":"aplicativo","texto":"Erro no aplicativo ao salvar formulário, mensagem na tela"},
+    {"categoria":"aplicativo","texto":"Aplicativo apresenta falha após atualização de versão"},
+    {"categoria":"aplicativo","texto":"Sistema retorna erro ao clicar no botão de cadastro"},
+    {"categoria":"financeiro","texto":"Fatura duplicada e cobrança errada no boleto"},
+    {"categoria":"financeiro","texto":"Pagamento efetuado mas boleto consta em aberto"},
+    {"categoria":"financeiro","texto":"Valor da mensalidade incorreto e dúvida sobre cobrança"},
+    {"categoria":"financeiro","texto":"Quero segunda via da fatura e data de vencimento"}
+  ]
+}
